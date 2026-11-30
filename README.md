@@ -8,12 +8,13 @@ Raccolta di esercizi in linguaggio C, organizzati per argomento.
 ## Argomenti
 
 - `01-basi`
-- `02-cicli`
-- `03-vettori`
-- `04-stringhe`
-- `05-matrici`
-- `06-funzioni`
-- `07-file`
+- `02-scelte`
+- `03-cicli`
+- `04-vettori`
+- `05-stringhe`
+- `06-matrici`
+- `07-funzioni`
+- `08-file`
 
 ## Come compilare ed eseguire
 
